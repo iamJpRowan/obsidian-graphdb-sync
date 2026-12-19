@@ -96,3 +96,4 @@ export function getCurrentRulePattern(
 	return rule?.pattern || null
 }
 
+

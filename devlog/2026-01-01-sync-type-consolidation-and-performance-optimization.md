@@ -288,3 +288,4 @@ MERGE (source)-[r:RELATIONSHIP_TYPE]->(target)
 
 The type system consolidation successfully unified queue and history types, simplifying the codebase and enabling better state tracking throughout the sync lifecycle. Neo4j statistics integration provides accurate reporting of database changes. UNWIND batching delivers significant performance improvements, particularly for relationship syncs, reducing query count by orders of magnitude. The configurable batch sizing allows users to optimize for their specific vault characteristics. Together, these changes provide a more maintainable, performant, and user-configurable sync system.
 
+
